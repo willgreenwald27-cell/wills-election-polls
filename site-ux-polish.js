@@ -160,14 +160,14 @@
       section.id='wg-forecast-comparison';
       section.setAttribute('aria-label','2026 Senate and House prediction versus results comparison');
       const block=(title,subtitle,d,r,u,details)=>'<article class="wg-compare-card '+(u?'result':'prediction')+'"><div class="wg-compare-label">'+title+'</div><div class="wg-compare-sub">'+subtitle+'</div><div class="wg-compare-numbers"><div class="wg-compare-num"><span>Democratic seats</span><strong class="wg-blue">'+d+'</strong></div><div class="wg-compare-num"><span>Republican seats</span><strong class="wg-red">'+r+'</strong></div></div><div class="wg-seats-bar" aria-label="'+d+' Democratic, '+r+' Republican, '+u+' uncalled"><i class="wg-bar-d" style="width:'+(100*d/(d+r+u))+'%"></i><i class="wg-bar-r" style="width:'+(100*r/(d+r+u))+'%"></i>'+(u?'<i class="wg-bar-u" style="width:'+(100*u/(d+r+u))+'%"></i>':'')+'</div><div class="wg-compare-foot">'+details+'</div></article>';
-      section.innerHTML='<div class="wg-compare-top"><div class="wg-compare-eyebrow">2026 MIDTERMS · FORECAST VS. RESULTS</div><h2>My predictions vs. the results</h2><p>My final Election Day predictions on the left and the reported November 18 counts on the right. Yellow represents uncalled seats.</p></div>'+
+      section.innerHTML='<div class="wg-compare-top"><div class="wg-compare-eyebrow">2026 MIDTERMS · FORECAST VS. RESULTS</div><h2>My predictions vs. the results</h2><p>My final Election Day predictions on the left and the reported seat counts on the right. Yellow represents uncalled seats.</p></div>'+
         '<div class="wg-chamber"><h3 class="wg-chamber-title">U.S. Senate</h3><div class="wg-compare-grid">'+
         block('MY PREDICTION','Final forecast · November 3',52,48,0,'100 seats · Prediction archived')+
         block('REPORTED COUNT','November 18 results snapshot',56,44,0,'All 100 seats called · Democratic caucus includes 2 independents')+
         '</div></div><div class="wg-chamber"><h3 class="wg-chamber-title">U.S. House</h3><div class="wg-compare-grid">'+
         block('MY PREDICTION','Final forecast · November 3',235,200,0,'435 seats · Prediction archived')+
-        block('REPORTED COUNT','November 18 · updated count',258,171,6,'429 called · 6 uncalled · Timestamped snapshot, not a live count')+
-        '</div></div><div class="wg-compare-source">Reported counts are a November 18 snapshot, not certified totals. <a href="https://abcnews.go.com/Politics/" target="_blank" rel="noopener">Senate reporting</a> · <a href="https://www.poliwave.com/us/live/midterms-2026/house?office=governors" target="_blank" rel="noopener">House snapshot</a></div>';
+        block('REPORTED COUNT','December 6 · reported count',260,173,2,'433 called · 2 uncalled · Timestamped snapshot, not a live count')+
+        '</div></div><div class="wg-compare-source">Senate snapshot: November 18; House snapshot: December 6, 2026. Reported counts are not certified totals. <a href="https://abcnews.go.com/Politics/" target="_blank" rel="noopener">Senate reporting</a> · <a href="https://apnews.com/article/82cf2d0c9ab5acfe11a800e54cb0e369" target="_blank" rel="noopener">Associated Press</a></div>';
     }
     // Keep the four-panel comparison immediately below the hero, ABOVE Last Updated.
     const hero=shell.querySelector(':scope > .reference-hero')||shell.querySelector('.reference-hero');
