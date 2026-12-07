@@ -1,6 +1,6 @@
 (()=>{
 'use strict';
-const SOURCE_HOUSE='https://www.poliwave.com/us/live/midterms-2026/house?office=governors';
+const SOURCE_HOUSE='https://apnews.com/article/82cf2d0c9ab5acfe11a800e54cb0e369';
 const SOURCE_SENATE='https://abcnews.com/Politics/live-updates/midterm-elections-live-updates?entryId=137839567&gsid=640af250-cc78-46e2-936f-c47668e9be8d&id=137782085';
 function card(label,subtitle,d,r,u,foot){
   const total=d+r+u;
@@ -29,7 +29,7 @@ function render(){
  }
  const section=document.createElement('section');
  section.id='wg-forecast-comparison';
- section.setAttribute('aria-label','Original 2026 election predictions compared with November 18 reported results');
+ section.setAttribute('aria-label','Original 2026 election predictions compared with reported results');
  section.innerHTML='<div class="wg-compare-top"><div class="wg-compare-eyebrow">2026 MIDTERMS · FORECAST VS RESULTS</div>'+
  '<h2>My predictions vs. the results</h2><p>The original Election Day forecasts are shown next to the reported seat counts. Yellow represents races not yet called in the result snapshots.</p></div>'+
  '<div class="wg-chamber"><h3 class="wg-chamber-title">U.S. Senate</h3><div class="wg-compare-grid">'+
@@ -38,9 +38,9 @@ function render(){
  '</div></div>'+
  '<div class="wg-chamber"><h3 class="wg-chamber-title">U.S. House of Representatives</h3><div class="wg-compare-grid">'+
  card('My final prediction','Election Day · November 3, 2026',235,200,0,'Original forecast · 435 seats')+
- card('Reported count','November 18 · updated count',258,171,6,'429 called · 6 uncalled · House result totals are not final')+
+ card('Reported count','December 6 · reported count',260,173,2,'433 called · 2 uncalled · House result totals are not final')+
  '</div></div>'+
- '<div class="wg-compare-source">Senate results: <a href="'+SOURCE_SENATE+'" target="_blank" rel="noopener">ABC News</a> · House results: <a href="'+SOURCE_HOUSE+'" target="_blank" rel="noopener">House results reference</a>. These are timestamped November 18, 2026 snapshots, not live-updating or certified results.</div>';
+ '<div class="wg-compare-source">Senate results: <a href="'+SOURCE_SENATE+'" target="_blank" rel="noopener">ABC News</a> · House results: <a href="'+SOURCE_HOUSE+'" target="_blank" rel="noopener">Associated Press</a>. Senate snapshot: November 18; House snapshot: December 6, 2026. These are reported, not live-updating or certified totals.</div>';
  if(hero)hero.insertAdjacentElement('afterend',section);
  else reference.insertAdjacentElement('afterbegin',section);
  return true;
